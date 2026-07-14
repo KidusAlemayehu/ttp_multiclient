@@ -8,7 +8,7 @@
 #include <openssl/err.h>
 #include <openssl/rand.h>
 #include "socket_utils.h"
-#include "ssl_utils.c"
+#include "ssl_utils.h"
 #include "connection.h"
 #include "config.h"
 #include "logger.h"
@@ -22,6 +22,7 @@ typedef struct{
 } client_info_t;
 
 void* client_handler    (void* arg){
+    pthread_detach(pthread_self());
     client_info_t *client_info = (client_info_t*) arg;
     int client_fd = client_info->client_fd;
     SSL *ssl = client_info->ssl;

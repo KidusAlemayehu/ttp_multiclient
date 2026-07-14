@@ -63,9 +63,6 @@ int main() {
 
         buffer[bytes_read] = '\0';
         printf("Received data from server: %s\n", buffer);
-
-        const char *response = "Data received successfully!";
-        SSL_write(ssl, response, strlen(response));
     }
 
     SSL_free(ssl);
