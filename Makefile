@@ -4,7 +4,7 @@ CFLAGS = -Wall -Wextra -Iinclude
 LDFLAGS = -lssl -lcrypto
 
 # Server source files
-SRC = src/main.c src/socket_utils.c src/logger.c src/connection.c
+SRC = src/main.c src/socket_utils.c src/logger.c src/connection.c src/ssl_utils.c src/rate_limiter.c
 OBJ = $(SRC:.c=.o)
 SERVER_TARGET = ttp_server
 

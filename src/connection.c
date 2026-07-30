@@ -7,7 +7,7 @@
 #include <netinet/in.h>
 #include <openssl/ssl.h>
 #include <openssl/err.h>
-#include "rate_limiter.c"
+#include "rate_limiter.h"
 #include "connection.h"
 #include "logger.h"
 
