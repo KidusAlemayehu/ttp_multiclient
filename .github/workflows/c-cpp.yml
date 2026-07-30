@@ -19,3 +19,6 @@ jobs:
 
     - name: Build project
       run: make
+
+    - name: Run test suite
+      run: ./run_tests.sh
